@@ -1,0 +1,35 @@
+body {
+    background-color: azure;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #f7485f
+}
+
+.zone {
+    border: 1px dotted #f83f;
+    margin: 6px 0;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-align: left;
+}
+
+#zoo {
+    border: 2px solid #5c3b09;
+    width: 300px;
+    margin: 16px auto;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #c74254;
+}
+
+button {
+    background-color: #f456f1;
+    color: rgb(37, 5, 5);
+    padding: 10px 24px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
